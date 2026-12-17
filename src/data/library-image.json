@@ -10459,7 +10459,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "image",
-    "image": "/images/library/image/Camille Turner_Afronautic Research Lab_2016_TYH.png"
+    "image": "/images/library/image/Camille Turner_Afronautic Research Lab_2016_TYH.png",
+    "color": [
+      8,
+      8,
+      8
+    ]
   },
   {
     "title": "Cold Shoulder",
@@ -10468,7 +10473,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "image",
-    "image": "/images/library/image/David Hammons_Cold Shoulder_1990_TYH.png"
+    "image": "/images/library/image/David Hammons_Cold Shoulder_1990_TYH.png",
+    "color": [
+      8,
+      8,
+      24
+    ]
   },
   {
     "title": "Organism",
@@ -10477,7 +10487,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "image",
-    "image": "/images/library/image/Hilary Harris_Organism_1975_TYH.png"
+    "image": "/images/library/image/Hilary Harris_Organism_1975_TYH.png",
+    "color": [
+      8,
+      8,
+      8
+    ]
   },
   {
     "title": "Hloni",
@@ -10486,7 +10501,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "image",
-    "image": "/images/library/image/Nontsikelelo'Lolo'Veleko_Hloni_2004_TYH.jpg"
+    "image": "/images/library/image/Nontsikelelo'Lolo'Veleko_Hloni_2004_TYH.jpg",
+    "color": [
+      40,
+      40,
+      40
+    ]
   },
   {
     "title": "Black Girl",
@@ -10495,7 +10515,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "image",
-    "image": "/images/library/image/Ousmane Sembène_Black Girl_1966_TYH.jpg"
+    "image": "/images/library/image/Ousmane Sembène_Black Girl_1966_TYH.jpg",
+    "color": [
+      40,
+      40,
+      40
+    ]
   },
   {
     "title": "Fountain",
@@ -10504,7 +10529,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "image",
-    "image": "/images/library/image/Rebecca Belmore_Fountain_2005_TYH.jpg"
+    "image": "/images/library/image/Rebecca Belmore_Fountain_2005_TYH.jpg",
+    "color": [
+      8,
+      8,
+      8
+    ]
   },
   {
     "title": "SIXSIXSIX",
@@ -10513,7 +10543,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "image",
-    "image": "/images/library/image/Samuel Fosso_SIXSIXSIX_2015_TYH.png"
+    "image": "/images/library/image/Samuel Fosso_SIXSIXSIX_2015_TYH.png",
+    "color": [
+      200,
+      200,
+      200
+    ]
   },
   {
     "title": "Shinichiro Arakawa Autumn Winter 1999",
@@ -10522,7 +10557,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "image",
-    "image": "/images/library/image/Shinichiro Arakawa_Shinichiro Arakawa Autumn-Winter_1999_TYH.png"
+    "image": "/images/library/image/Shinichiro Arakawa_Shinichiro Arakawa Autumn-Winter_1999_TYH.png",
+    "color": [
+      40,
+      40,
+      40
+    ]
   },
   {
     "title": "Shinichiro Arakawa Spring Summer 1998",
@@ -10531,7 +10571,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "image",
-    "image": "/images/library/image/Shinichiro Arakawa_Shinichiro Arakawa Spring-Summer_1998_TYH.png"
+    "image": "/images/library/image/Shinichiro Arakawa_Shinichiro Arakawa Spring-Summer_1998_TYH.png",
+    "color": [
+      8,
+      8,
+      8
+    ]
   },
   {
     "title": "N/A",
@@ -10540,7 +10585,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "image",
-    "image": "/images/library/image/N_A_N_A_1999_TYH.png"
+    "image": "/images/library/image/N_A_N_A_1999_TYH.png",
+    "color": [
+      24,
+      24,
+      24
+    ]
   },
   {
     "title": "Bushman",

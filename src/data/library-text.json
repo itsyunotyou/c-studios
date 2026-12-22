@@ -2964,7 +2964,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "text",
-    "image": "/images/library/text/ClariceLispector_CompleteStories_2015_YA.png"
+    "image": "/images/library/text/ClariceLispector_CompleteStories_2015_YA.png",
+    "color": [
+      248,
+      248,
+      248
+    ]
   },
   {
     "title": "L.A. Object & David Hammons Body Prints",
@@ -2973,7 +2978,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "text",
-    "image": "/images/library/text/ConnieRogersTiltonandLindsayCharlwood(eds.)_L.A.Object&DavidHammonsBodyPrints_2011_YA.jpg"
+    "image": "/images/library/text/ConnieRogersTiltonandLindsayCharlwood(eds.)_L.A.Object&DavidHammonsBodyPrints_2011_YA.jpg",
+    "color": [
+      248,
+      248,
+      248
+    ]
   },
   {
     "title": "The Poetics of Space",
@@ -2982,7 +2992,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "text",
-    "image": "/images/library/text/GastonBachelard_ThePoeticsofSpace_1964_YA.jpeg"
+    "image": "/images/library/text/GastonBachelard_ThePoeticsofSpace_1964_YA.jpeg",
+    "color": [
+      248,
+      248,
+      248
+    ]
   },
   {
     "title": "Anti-Oedipus: Capitalism and Schizophrenia",
@@ -2991,7 +3006,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "text",
-    "image": "/images/library/text/GillesDeleuzeandFélixGuattari_Anti-Oedipus_CapitalismandSchizophrenia_1977_YA.jpg"
+    "image": "/images/library/text/GillesDeleuzeandFélixGuattari_Anti-Oedipus_CapitalismandSchizophrenia_1977_YA.jpg",
+    "color": [
+      248,
+      248,
+      232
+    ]
   },
   {
     "title": "Angst",
@@ -3000,7 +3020,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "text",
-    "image": "/images/library/text/HélèneCixous,SophieLewis(translation)_Angst_2026_YA.webp"
+    "image": "/images/library/text/HélèneCixous,SophieLewis(translation)_Angst_2026_YA.webp",
+    "color": [
+      24,
+      24,
+      24
+    ]
   },
   {
     "title": "A Lover's Discourse: Fragments",
@@ -3009,7 +3034,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "text",
-    "image": "/images/library/text/RolandBarthes_ALoversDiscourse_Fragments_1990_YA.webp"
+    "image": "/images/library/text/RolandBarthes_ALoversDiscourse_Fragments_1990_YA.webp",
+    "color": [
+      24,
+      24,
+      8
+    ]
   },
   {
     "title": "The Fashion System",
@@ -3018,6 +3048,11 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "text",
-    "image": "/images/library/text/RolandBarthes_TheFashionSystem_1983_YA.jpeg"
+    "image": "/images/library/text/RolandBarthes_TheFashionSystem_1983_YA.jpeg",
+    "color": [
+      248,
+      248,
+      56
+    ]
   }
 ]

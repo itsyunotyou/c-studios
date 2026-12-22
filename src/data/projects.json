@@ -151,6 +151,14 @@
     "slug": "curation",
     "projects": [
       {
+        "title": "ANDU MASEBO | AROUND SOUND",
+        "year": "2026",
+        "description": "Co-curated and produced Around Sound, a one-day live improvisation project bringing eight emerging artists into musical dialogue, in collaboration with OPEN Studio, furniture designer Andu Masebo and music curator Errol Anderson.",
+        "slug": "andu-masebo-around-sound",
+        "images": [],
+        "driveFolder": "1pUVNwdi_1q57ed08zLWCedaR1HyH58qq"
+      },
+      {
         "title": "ALLEN-GOLDER CARPENTER — SOJOURN, CAMDEN ARTS CENTRE",
         "year": "2026",
         "description": "Curated and facilitated Allen-Golder Carpenter's UK debut performance, installation and screening of 'Sojourn' (2025) set to a live score by Richie Culver at Camden Arts Centre.",
@@ -444,6 +452,22 @@
     "slug": "creative-direction",
     "projects": [
       {
+        "title": "EWUSIE | SS27 ' IN LIEU OF FLOWERS' LONDON FASHION WEEK PRESENTATION",
+        "year": "2026",
+        "description": "Developed the spatial design concept and curated an art exhibition for EWUSIE's SS27 London Fashion Week presentation 'In lieu of Flowers\" at Town Hall King's Cross.",
+        "slug": "ewusie-ss27-in-lieu-of-flowers-london-fashion-week-presentation",
+        "images": [],
+        "driveFolder": "10QTpBMuo1a-b7lHVkT7Q4z7Gq3qQjxKp"
+      },
+      {
+        "title": "MASCARA FILM — TO PIN A TAIL EXHIBITION",
+        "year": "2026",
+        "description": "Delivered sound direction for photographer and fine artist Cassia Agyeman’s short film MÁSCARA, screened as part of her debut solo exhibition To Pin the Tail at Manor Place.",
+        "slug": "mascara-film-to-pin-a-tail-exhibition",
+        "images": [],
+        "driveFolder": "1jGLz0-3WNT8JQteTlkQSStsuINwyIh_a"
+      },
+      {
         "title": "AKEEM SMITH STUDIO",
         "year": "2025",
         "description": "Supported Akeem Smith on styling briefs through visual research, and image sourcing for a selection of high-profile musicians and exhibition development.",
@@ -590,6 +614,22 @@
     "name": "Cultural Research",
     "slug": "cultural-research",
     "projects": [
+      {
+        "title": "YASMINA ATTA | FAMILY MATTERS INTERVIEW",
+        "year": "2026",
+        "description": "Interviewed Yasmina Atta for Family Style's Deep Cuts Series, December 2026 Editiion.",
+        "slug": "yasmina-atta-family-matters-interview",
+        "images": [],
+        "driveFolder": "1j_dJJ2S9EAyoXIT-0xNoZ53ZnNh7dG1P"
+      },
+      {
+        "title": "AVA FESTIVAL & CONFERENCE 2026 | PRESENTED BY NOTHING",
+        "year": "2026",
+        "description": "Invited to speak as part of the panel Nothing Presents: What Does Music Need Now? at the Audio Visual Arts Festival & Conference (AVA), London 2026.",
+        "slug": "ava-festival-conference-2026-presented-by-nothing",
+        "images": [],
+        "driveFolder": "1zBGJTloSBaoUgPp3f5NrKSt_PbLHpU3Y"
+      },
       {
         "title": "ROYAL ACADEMY OF ARTS — OBI AGWAM — ‘REIMAGINING THE CANON’ PANEL",
         "year": "2026",

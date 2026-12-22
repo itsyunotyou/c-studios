@@ -2910,7 +2910,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "text",
-    "image": "/images/library/text/Buchi Emecheta_Destination Biafra_1982_TYH.png"
+    "image": "/images/library/text/Buchi Emecheta_Destination Biafra_1982_TYH.png",
+    "color": [
+      232,
+      200,
+      184
+    ]
   },
   {
     "title": "Black Geographies and the Politics of Place",
@@ -2919,7 +2924,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "text",
-    "image": "/images/library/text/Clyde Woods_Katherine McKittrick_Black Geographies and the Politics of Place_2007_TYH.png"
+    "image": "/images/library/text/Clyde Woods_Katherine McKittrick_Black Geographies and the Politics of Place_2007_TYH.png",
+    "color": [
+      248,
+      248,
+      248
+    ]
   },
   {
     "title": "Medium Hot Images in the Age of Heat",
@@ -2928,7 +2938,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "text",
-    "image": "/images/library/text/Hito Steyerl_Medium Hot-Images in the Age of Heat_2026_TYH.png"
+    "image": "/images/library/text/Hito Steyerl_Medium Hot-Images in the Age of Heat_2026_TYH.png",
+    "color": [
+      8,
+      8,
+      8
+    ]
   },
   {
     "title": "Dub Soundscapes and Shattered Songs in Jamaican Reggae",
@@ -2937,7 +2952,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "text",
-    "image": "/images/library/text/Michael E Veal_Dub-Soundscapes and Shattered Songs in Jamaican Reggae_2007_TYH.jpg"
+    "image": "/images/library/text/Michael E Veal_Dub-Soundscapes and Shattered Songs in Jamaican Reggae_2007_TYH.jpg",
+    "color": [
+      56,
+      56,
+      40
+    ]
   },
   {
     "title": "Dark Matters On The Surveillance of Blackness",
@@ -2946,7 +2966,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "text",
-    "image": "/images/library/text/Simone Browne_Dark Matters-On The Surveillance of Blackness_2015_TYH.webp"
+    "image": "/images/library/text/Simone Browne_Dark Matters-On The Surveillance of Blackness_2015_TYH.webp",
+    "color": [
+      8,
+      24,
+      8
+    ]
   },
   {
     "title": "Dark Laboratory",
@@ -2955,7 +2980,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "text",
-    "image": "/images/library/text/Tao Leigh Goffe_Dark Laboratory_2024_TYH.png"
+    "image": "/images/library/text/Tao Leigh Goffe_Dark Laboratory_2024_TYH.png",
+    "color": [
+      232,
+      168,
+      56
+    ]
   },
   {
     "title": "Complete Stories",

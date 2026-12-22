@@ -7263,7 +7263,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "sound",
-    "image": "/images/library/sound/IivanaMišukkaandArjaKastinen_IivanaMišukka_2023_YA.jpg"
+    "image": "/images/library/sound/IivanaMišukkaandArjaKastinen_IivanaMišukka_2023_YA.jpg",
+    "color": [
+      232,
+      232,
+      216
+    ]
   },
   {
     "title": "77 Live",
@@ -7272,7 +7277,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "sound",
-    "image": "/images/library/sound/LesRallizesDénudés_77Live_2022_YA.png"
+    "image": "/images/library/sound/LesRallizesDénudés_77Live_2022_YA.png",
+    "color": [
+      136,
+      40,
+      56
+    ]
   },
   {
     "title": "All Rendered Truth",
@@ -7282,7 +7292,12 @@
     "by": "Yasmina Atta",
     "category": "sound",
     "notes": "George King (filmmaker)",
-    "image": "/images/library/sound/LonnieHolley_AllRenderedTruth_2012_YA.png"
+    "image": "/images/library/sound/LonnieHolley_AllRenderedTruth_2012_YA.png",
+    "color": [
+      8,
+      8,
+      8
+    ]
   },
   {
     "title": "Chess of the Wind Soundtrack",
@@ -7291,7 +7306,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "sound",
-    "image": "/images/library/sound/SheidaGharachedaghi_ChessoftheWindSoundtrack_1976_YA.jpg"
+    "image": "/images/library/sound/SheidaGharachedaghi_ChessoftheWindSoundtrack_1976_YA.jpg",
+    "color": [
+      56,
+      24,
+      8
+    ]
   },
   {
     "title": "Triad (黑 社 會)",
@@ -7300,7 +7320,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "sound",
-    "image": "/images/library/sound/TriadGod_Triad(黑 社 會)_2019_YA.jpeg"
+    "image": "/images/library/sound/TriadGod_Triad(黑 社 會)_2019_YA.jpeg",
+    "color": [
+      8,
+      8,
+      8
+    ]
   },
   {
     "title": "If I Had a Pair of Wings: Jamaican Doo Wop, Vol. 2",
@@ -7309,7 +7334,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "sound",
-    "image": "/images/library/sound/VariousArtists(TheBluesBusters)_IfIHadaPairofWings_JamaicanDooWop,Vol. 2_2019_YA.jpg"
+    "image": "/images/library/sound/VariousArtists(TheBluesBusters)_IfIHadaPairofWings_JamaicanDooWop,Vol. 2_2019_YA.jpg",
+    "color": [
+      104,
+      136,
+      136
+    ]
   },
   {
     "title": "Identity",
@@ -7318,6 +7348,11 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "sound",
-    "image": "/images/library/sound/X-RaySpex_Identity_1978_YA.jpg"
+    "image": "/images/library/sound/X-RaySpex_Identity_1978_YA.jpg",
+    "color": [
+      8,
+      8,
+      8
+    ]
   }
 ]

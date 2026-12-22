@@ -10599,7 +10599,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "image",
-    "image": "/images/library/image/DavidSchickele_Bushman_1971_YA.jpg"
+    "image": "/images/library/image/DavidSchickele_Bushman_1971_YA.jpg",
+    "color": [
+      24,
+      24,
+      24
+    ]
   },
   {
     "title": "Leila and the Wolves (ليلى والذئاب)",
@@ -10617,7 +10622,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "image",
-    "image": "/images/library/image/HermanLandshoff(photograph)_EvaHesseinHerBoweryStudio_1967_YA.jpeg"
+    "image": "/images/library/image/HermanLandshoff(photograph)_EvaHesseinHerBoweryStudio_1967_YA.jpeg",
+    "color": [
+      8,
+      8,
+      8
+    ]
   },
   {
     "title": "Shadows",
@@ -10635,7 +10645,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "image",
-    "image": "/images/library/image/KarlheinzWeinberger_HorseshoeBuckle_1962_YA.webp"
+    "image": "/images/library/image/KarlheinzWeinberger_HorseshoeBuckle_1962_YA.webp",
+    "color": [
+      8,
+      8,
+      8
+    ]
   },
   {
     "title": "SALE2 No.30 Special Issue",
@@ -10644,7 +10659,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "image",
-    "image": "/images/library/image/MakotoOhrui(ed.)_SALE2No.30Special Issue_1987_YA.jpg"
+    "image": "/images/library/image/MakotoOhrui(ed.)_SALE2No.30Special Issue_1987_YA.jpg",
+    "color": [
+      216,
+      216,
+      216
+    ]
   },
   {
     "title": "Lisa Lyon",
@@ -10653,7 +10673,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "image",
-    "image": "/images/library/image/RobertMapplethorpe_LisaLyon_1981_YA.webp"
+    "image": "/images/library/image/RobertMapplethorpe_LisaLyon_1981_YA.webp",
+    "color": [
+      216,
+      216,
+      216
+    ]
   },
   {
     "title": "Paintings",
@@ -10662,7 +10687,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "image",
-    "image": "/images/library/image/SomayaCritchlow_Paintings_2021_YA.jpeg"
+    "image": "/images/library/image/SomayaCritchlow_Paintings_2021_YA.jpeg",
+    "color": [
+      56,
+      40,
+      24
+    ]
   },
   {
     "title": "Untitled (\"Petrina on bed\")",
@@ -10671,6 +10701,11 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "image",
-    "image": "/images/library/image/StevenCuffie_Untitled(Petrina on bed)_1979_YA.png"
+    "image": "/images/library/image/StevenCuffie_Untitled(Petrina on bed)_1979_YA.png",
+    "color": [
+      248,
+      248,
+      248
+    ]
   }
 ]

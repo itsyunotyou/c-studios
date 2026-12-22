@@ -7200,7 +7200,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "sound",
-    "image": "/images/library/sound/Alton Ellis_La La Means I Love You (Cover)_1968_TYH.png"
+    "image": "/images/library/sound/Alton Ellis_La La Means I Love You (Cover)_1968_TYH.png",
+    "color": [
+      216,
+      200,
+      168
+    ]
   },
   {
     "title": "Try Me",
@@ -7209,7 +7214,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "sound",
-    "image": "/images/library/sound/Dej Loaf_Try Me_2014_TYH.png"
+    "image": "/images/library/sound/Dej Loaf_Try Me_2014_TYH.png",
+    "color": [
+      216,
+      200,
+      184
+    ]
   },
   {
     "title": "Witchdoctor's Son",
@@ -7218,7 +7228,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "sound",
-    "image": "/images/library/sound/Dudu Pukwana_John Tchicai_Johnny Dyani_Witchdoctors Son_1978_TYH.png"
+    "image": "/images/library/sound/Dudu Pukwana_John Tchicai_Johnny Dyani_Witchdoctors Son_1978_TYH.png",
+    "color": [
+      56,
+      120,
+      104
+    ]
   },
   {
     "title": "Nothing Like This",
@@ -7227,7 +7242,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "sound",
-    "image": "/images/library/sound/J Dilla_Nothing Like This_2003_TYH.png"
+    "image": "/images/library/sound/J Dilla_Nothing Like This_2003_TYH.png",
+    "color": [
+      8,
+      8,
+      8
+    ]
   },
   {
     "title": "Looking For",
@@ -7236,7 +7256,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "sound",
-    "image": "/images/library/sound/Mizan K_Looking For_2015_TYH.png"
+    "image": "/images/library/sound/Mizan K_Looking For_2015_TYH.png",
+    "color": [
+      24,
+      40,
+      88
+    ]
   },
   {
     "title": "GRew Up (YGs to OGs)",
@@ -7245,7 +7270,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "sound",
-    "image": "/images/library/sound/Sam G_GRew Up (YGs to OGs)_2011_TYH.jpg"
+    "image": "/images/library/sound/Sam G_GRew Up (YGs to OGs)_2011_TYH.jpg",
+    "color": [
+      248,
+      248,
+      248
+    ]
   },
   {
     "title": "Buchla Concerts 1975",
@@ -7254,7 +7284,12 @@
     "added": "14/10/2026",
     "by": "Timothy Yanick Hunter",
     "category": "sound",
-    "image": "/images/library/sound/Suzanne Ciani_Buchla Concerts_1975_TYH.png"
+    "image": "/images/library/sound/Suzanne Ciani_Buchla Concerts_1975_TYH.png",
+    "color": [
+      184,
+      168,
+      120
+    ]
   },
   {
     "title": "Iivana Mišukka",

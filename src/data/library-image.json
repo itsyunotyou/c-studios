@@ -10613,7 +10613,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "image",
-    "image": "/images/library/image/HeinySrour_LeilaandtheWolves_1984_YA.jpg"
+    "image": "/images/library/image/HeinySrour_LeilaandtheWolves_1984_YA.jpg",
+    "color": [
+      152,
+      152,
+      152
+    ]
   },
   {
     "title": "Eva Hesse in Her Bowery Studio",
@@ -10636,7 +10641,12 @@
     "added": "14/12/2026",
     "by": "Yasmina Atta",
     "category": "image",
-    "image": "/images/library/image/JohnCassavetes_Shadows_1959_YA.jpg"
+    "image": "/images/library/image/JohnCassavetes_Shadows_1959_YA.jpg",
+    "color": [
+      216,
+      216,
+      200
+    ]
   },
   {
     "title": "Horseshoe Buckle",
